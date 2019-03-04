@@ -34,6 +34,7 @@ Below I will give you a comparison of graphics and command line using `vi` and `
 
 ### `vi` and `cat` on command line vs. desktop graphics
 
+#### `vi`
 When you type `vi README`, is like saying, "Hey, Linux, Please use the app called `vi` to open `README`".
 The corresponding operations on desktop graphics is like, double click the README.docx. 
 While you do that, you are using your mouse. 
@@ -54,3 +55,9 @@ You only have "plain text"!
 
 
 [![Image from Gyazo](https://i.gyazo.com/aad61e3161a7168f5259db199d636175.png)](https://gyazo.com/aad61e3161a7168f5259db199d636175)
+
+#### `cat`
+
+`vi` is for editting. `cat` is for viewing. (It is actually "concatenate", but we do not go that deep.) Think as `vi` is MS Word, and `cat` is "Preview" on Mac OS or "Adobe Acrobat Reader" on Windows. 
+
+[![Image from Gyazo](https://i.gyazo.com/e5a4ea37e8492f9ad59975abd630166b.png)](https://gyazo.com/e5a4ea37e8492f9ad59975abd630166b)
