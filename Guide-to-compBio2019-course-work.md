@@ -131,6 +131,12 @@ In short, we are supposed to
 2. Change the input and output of each script to make everything connected, to run them for 10x, 20x, 80x. And do what have written there (observe the impact of the input data quality on the resulting genome assembly).
 3. Only run the QC steps for task number 2. And then, based on the results/impression/knowledge we get from the task 1, we predict the goodness of the genome assembly, rather than run the assembly steps (which could be done, but need some other databases I guess).  
 
+#### What exactly to be changed?
+
+See the screenshot below. All the "40x" means that, the whole pipeline is written for "40x" dataset. You need to change them all to run for 10x, 20x, 80x.
+
+[![Image from Gyazo](https://i.gyazo.com/29e1663d5af40e46575ce2cb17c297c3.png)](https://gyazo.com/29e1663d5af40e46575ce2cb17c297c3)
+
 ### Before you go
 
 Enter `./data/` folder, and run `./README` if you have not done so. This is to download some other data, specifically the databases needed by some app (check the content of the `README`). This step takes some time. 
