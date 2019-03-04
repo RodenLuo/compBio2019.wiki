@@ -3,6 +3,7 @@ This wiki page is intended to give an auxiliary guide to the compBio2019 course 
 
 ## Work on IBEX
 
+### Basics
 First, one needs to know what is IBEX. This is given in the lecture before the hands-on session. I am not going to go too much deep. But the basic idea is that often times the local computer (your laptop) is not powerful enough to perform the scientific computation. One need to use much more powerful machine(s) to do that. In this case, we use ibex. 
 
 Access to ibex, if you are on Mac, open an APP called `terminal`; if you are one Windows, download "[babun](http://babun.github.io/)" and install it and then open it (you can install any other shell application on Windows but I suggest `babun`). Then type the following on the newly opened window. I will use my user name `luod` to demonstrate, you will need to change it accordingly. Check the screenshot below. You will need to type your password (unless you did some magic work called ssh key authentication).
@@ -18,6 +19,7 @@ cd
 pwd
 cp
 mv
+cat
 vi # talk about this in a sec
 ```
 
@@ -25,5 +27,30 @@ That gives you how to enter into a certain folder.
 Then you need to know how to edit a file on linux. 
 That where `vi` comes in handy. You can google "vi tutorial ". 
 I found this [one](https://www.openvim.com/) very interesting.  
-You can also use `nano` instead of `vi`.
+You can also choose `nano` instead of `vi` 
+(some people find that easier), 
+and then google "nano tutorial".
+Below I will give you a comparison of graphics and command line using `vi` and `cat` as examples. 
 
+### `vi` and `cat` on command line vs. desktop graphics
+
+When you type `vi README`, is like saying, "Hey, Linux, Please use the app called `vi` to open `README`".
+The corresponding operations on desktop graphics is like, double click the README.docx. 
+While you do that, you are using your mouse. 
+But behind the scene, the computer is running something like `MS_Word README.docx`.
+
+[![Image from Gyazo](https://i.gyazo.com/7ee9dbae74687b6d9e547689f96513e2.png)](https://gyazo.com/7ee9dbae74687b6d9e547689f96513e2)
+
+After you hit enter, you are now in the `vi` application, just like you are in MS Word. 
+You may need to learn the tutorial I mentioned above for `vi`. 
+One thing to keep in mind is, basically, if you are in Linux, 
+you lose all the nice features of MS Word, say, 
+the beautiful looking fonts,
+change size of the font,
+give any color you want,
+insert table, pictures, etc.
+You only have "plain text"! 
+(As you learn more, you may find something fancier things in linux too.) 
+
+
+[![Image from Gyazo](https://i.gyazo.com/aad61e3161a7168f5259db199d636175.png)](https://gyazo.com/aad61e3161a7168f5259db199d636175)
