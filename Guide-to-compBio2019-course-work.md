@@ -90,3 +90,5 @@ Actually, these scripts are exactly the code we need to run.
 
 ### How to run code/script
 
+The way you run these scripts is by typing `sbatch <script_name>`. 
+(And this is the way to submit most of your jobs to ibex.)
