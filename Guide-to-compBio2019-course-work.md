@@ -10,3 +10,14 @@ Access to ibex, if you are on Mac, open an APP called `terminal`; if you are one
 [![Image from Gyazo](https://i.gyazo.com/0697e7f7f1c323ff33e484b337fcd789.png)](https://gyazo.com/0697e7f7f1c323ff33e484b337fcd789)
 
 
+Once you see the welcome message like me, you are on ibex. Once you are on ibex, you no longer have the mouse or the nice looking graphics like your laptop. Then you need to know how to navigate yourself on ibex (find folders, files, use applications). This has been covered in the lecture before. But here is the [tutorial](http://www.ee.surrey.ac.uk/Teaching/Unix/) I used when I first learned unix/linux. At least you need to go through "Tutorial One" and "Tutorial Two". You at least need to master the following commands (if not covered in the tutorial, you want to google it, when you google a command in linux, follow the word by linux, e.g. Google "pwd linux"):
+
+```
+ls
+cd
+pwd
+cp
+mv
+vi # talk about this in a sec
+```
+
