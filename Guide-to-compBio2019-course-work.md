@@ -121,3 +121,12 @@ An analogy using a real-world example (simplified, not exactly match on every st
 Reading tips: Zoom the picture in the browser. Read left and right in parallel. Read from circled 1 to circled 4.
 
 ### What exactly need to be done in the course work?
+
+If you read carefully the course work PDF for DNA assembly, "Computational Bioscience_Practical_Genomics.pdf", you will find the following words. 
+
+[![Image from Gyazo](https://i.gyazo.com/c1b4a9563f444251e20727d8411bf9e2.png)](https://gyazo.com/c1b4a9563f444251e20727d8411bf9e2)
+
+In short, we are supposed to
+1. Run all the scripts for 40x reads. (everything is already written there, just run, i.e. just `sbatch`.)
+2. Change the input and output of each script to make everything connected, to run them for 10x, 20x, 80x. And do what have written there (observe the impact of the input data quality on the resulting genome assembly).
+3. Only run the QC steps for task number 2. And then, based on the results/impression/knowledge we get from the task 1, we predict the goodness of the genome assembly, rather than run the assembly steps (which could be done, but need some other databases I guess).  
