@@ -119,3 +119,5 @@ An analogy using a real-world example (simplified, not exactly match on every st
 [![Image from Gyazo](https://i.gyazo.com/2b0ae71312d5cd405c7455e1aa4e42f3.png)](https://gyazo.com/2b0ae71312d5cd405c7455e1aa4e42f3)
 
 Reading tips: Zoom the picture in the browser. Read left and right in parallel. Read from circled 1 to circled 4.
+
+### What exactly need to be done in the course work?
