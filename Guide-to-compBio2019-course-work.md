@@ -14,7 +14,7 @@ This wiki page is intended to give an auxiliary guide to the compBio2019 course 
     - [What exactly need to be done in the course work?](https://github.com/RodenLuo/compBio2019/wiki/Guide-to-compBio2019-course-work#what-exactly-need-to-be-done-in-the-course-work)
         - [What exactly to be changed?](https://github.com/RodenLuo/compBio2019/wiki/Guide-to-compBio2019-course-work#what-exactly-to-be-changed)
     - [Before you go](https://github.com/RodenLuo/compBio2019/wiki/Guide-to-compBio2019-course-work#before-you-go)
-    - [One more thing: download data from ibex]()
+    - [One more thing: download data from ibex](https://github.com/RodenLuo/compBio2019/wiki/Guide-to-compBio2019-course-work#one-more-thing-download-data-from-ibex)
 
 
 ## Work on IBEX
