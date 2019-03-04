@@ -74,9 +74,19 @@ I have seen several people running code as shown in the screenshot.
 This is not the intended way to run the code and finish the work 
 (mentioned by instructors, probably get not heard or not understood).
 
+### Locate where is the code
+
 You **DO NOT** have to write or copy paste the code by yourself. 
 All the code is already written there. 
 You just need to change something.
 
 [![Image from Gyazo](https://i.gyazo.com/86cf17040f58e1569f9f7af0bd387397.png)](https://gyazo.com/86cf17040f58e1569f9f7af0bd387397)
+
+Read carefully and compare the codes in PDF and the contents of these so-called script files.
+You will find that they are very similar. 
+Actually, these scripts are exactly the code we need to run.
+
+[![Image from Gyazo](https://i.gyazo.com/54760c950a8eb9aa73fe73b03b9197bf.png)](https://gyazo.com/54760c950a8eb9aa73fe73b03b9197bf)
+
+### How to run code/script
 
