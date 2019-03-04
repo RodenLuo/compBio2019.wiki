@@ -74,4 +74,9 @@ I have seen several people running code as shown in the screenshot.
 This is not the intended way to run the code and finish the work 
 (mentioned by instructors, probably get not heard or not understood).
 
+You **DO NOT** have to write or copy paste the code by yourself. 
+All the code is already written there. 
+You just need to change something.
+
+[![Image from Gyazo](https://i.gyazo.com/86cf17040f58e1569f9f7af0bd387397.png)](https://gyazo.com/86cf17040f58e1569f9f7af0bd387397)
 
