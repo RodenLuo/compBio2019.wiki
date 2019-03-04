@@ -14,7 +14,7 @@ This wiki page is intended to give an auxiliary guide to the compBio2019 course 
     - [What exactly need to be done in the course work?](https://github.com/RodenLuo/compBio2019/wiki/Guide-to-compBio2019-course-work#what-exactly-need-to-be-done-in-the-course-work)
         - [What exactly to be changed?](https://github.com/RodenLuo/compBio2019/wiki/Guide-to-compBio2019-course-work#what-exactly-to-be-changed)
     - [Before you go](https://github.com/RodenLuo/compBio2019/wiki/Guide-to-compBio2019-course-work#before-you-go)
-    
+    - [One more thing: download data from ibex]()
 
 
 ## Work on IBEX
@@ -160,3 +160,30 @@ Enter `./data/` folder, and run `./README` if you have not done so. This is to d
 Read again the course work PDF.
 
 The RNA-seq part, DESeq2, will come soon. (If you find this useful.)
+
+### One more thing: download data from ibex
+
+This is mentioned in the PDF at here.
+
+[![Image from Gyazo](https://i.gyazo.com/88c21000c890f2cbb8a43faab49719dd.png)](https://gyazo.com/88c21000c890f2cbb8a43faab49719dd)
+
+What you do is:
+1. On your local computer, in terminal, run `scp`.
+2. But before that, you need to find the path of the file you want to download.
+3. Compose the full command you need to download the data.
+
+See the screenshot below for one example:
+
+Say I want to download `multiqc_report.html` under `compBio2019/00_inputQC/`. 
+I first find the path to that file then compose the whole command to download it.
+It is finally downloaded to my desktop.
+
+[![Image from Gyazo](https://i.gyazo.com/0f16b9c0df82e184d855315adc7d52a9.png)](https://gyazo.com/0f16b9c0df82e184d855315adc7d52a9)
+
+[![Image from Gyazo](https://i.gyazo.com/4ca8f2488f1cf942c3156745d1e2a4e0.png)](https://gyazo.com/4ca8f2488f1cf942c3156745d1e2a4e0)
+
+If you are on Windows, you can use "[WinSCP](https://winscp.net/eng/download.php)". 
+Google "WinSCP tutorial" or find videos on YouTube to learn how to use it.
+This is the so-called FTP software, helping transferring data between local computer and server.
+Mac OS has similar FTP software, like [FileZilla](https://filezilla-project.org/download.php). 
+But `scp` on Mac works very well. 
