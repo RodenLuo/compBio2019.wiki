@@ -92,3 +92,11 @@ Actually, these scripts are exactly the code we need to run.
 
 The way you run these scripts is by typing `sbatch <script_name>`. 
 (And this is the way to submit most of your jobs to ibex.)
+See screenshot below. 
+
+[![Image from Gyazo](https://i.gyazo.com/087f0555d53ad0567b839d0f10bd5658.png)](https://gyazo.com/087f0555d53ad0567b839d0f10bd5658)
+
+You can use `squeue` to see all jobs by all users. 
+Use `squeue | grep <user_name>` to see your own jobs.
+You can see the job state in the output of `squeue`.
+
