@@ -114,3 +114,5 @@ In short:
 1. When we `ssh <user_name>@<ip_address_or_domain>` to login to ibex, we (user) go from local computer to the login node (a computer that is powerful, but may not that powerful as the compute nodes).
 2. When we "`sbatch <script_name>`", we are using `sbatch` to send the job named "<script_name>" to "`slurm` job manager", `slurm` will further ask one (or more) of the computer node(s) to execute the job. 
 
+An analogy using a real-world example (simplified, not exactly match on every step, but enough to get the idea). I want someone to make the breakfast for me. I then write a document indicating what need to be done. I send the document via Gmail to someone, say Sarah. Sarah then executes all the necessary steps. Finally, I get the breakfast, which is the "result". See the below screenshot for the comparison of this example and the real bioinformatics analysis command.
+
