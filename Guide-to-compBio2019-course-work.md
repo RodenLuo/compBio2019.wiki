@@ -117,3 +117,5 @@ In short:
 An analogy using a real-world example (simplified, not exactly match on every step, but enough to get the idea). I want someone to make the breakfast for me. I then write a document indicating what need to be done. I send the document via Gmail to someone, say Sarah. Sarah then executes all the necessary steps. Finally, I get the breakfast, which is the "result". See the below screenshot for the comparison of this example and the real bioinformatics analysis command.
 
 [![Image from Gyazo](https://i.gyazo.com/2b0ae71312d5cd405c7455e1aa4e42f3.png)](https://gyazo.com/2b0ae71312d5cd405c7455e1aa4e42f3)
+
+Reading tips: Zoom the picture in the browser. Read left and right in parallel. Read from circled 1 to circled 4.
