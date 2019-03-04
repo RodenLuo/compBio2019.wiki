@@ -21,3 +21,4 @@ mv
 vi # talk about this in a sec
 ```
 
+That gives you how to enter into a certain folder. Then you need to know how to edit a file on linux. That where `vi` comes in handy. You can google "vi tutorial ". I found this [one](https://www.openvim.com/) very interesting. 
