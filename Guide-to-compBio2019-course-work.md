@@ -102,5 +102,15 @@ You can see the job state in the output of `squeue`.
 
 ### What is the meaning of "`sbatch <script_name>`"
 
+**This is not of immediately interst to the course work. 
+But understanding this will help a lot.**
+
 I will use one example in real world to explain this. 
-But before that, you need to know 
+But before that, you need to know something called "Login node vs. Compute Node", see the screenshot below (taken from page 4 of [IBEX Hardware and Software stack](https://www.hpc.kaust.edu.sa/sites/default/files/files/public/Cluster_training/17_01_2019/1.IBEX_Hardware_and_Software-min.pdf) found from ibex [training](https://www.hpc.kaust.edu.sa/ibex/training), the screenshot itself is originally taken from https://wiki.rc.hms.harvard.edu/).
+
+[![Image from Gyazo](https://i.gyazo.com/6c4e09c97b03f8ae4915e5514d5845f1.png)](https://gyazo.com/6c4e09c97b03f8ae4915e5514d5845f1)
+
+In short:
+1. When we `ssh <user_name>@<ip_address_or_domain>` to login to ibex, we (user) go from local computer to the login node (a computer that is powerful, but may not that powerful as the compute nodes).
+2. When we "`sbatch <script_name>`", we are using `sbatch` to send the job named "<script_name>" to "`slurm` job manager", `slurm` will further ask one (or more) of the computer node(s) to execute the job. 
+
