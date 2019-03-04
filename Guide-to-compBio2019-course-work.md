@@ -70,3 +70,8 @@ Familiarize yourself with the above commands and then come to the homework.
 I have seen several people running code as shown in the screenshot.
 
 [![Image from Gyazo](https://i.gyazo.com/554e85475570600cb124bf5b7d786cbb.png)](https://gyazo.com/554e85475570600cb124bf5b7d786cbb)
+
+This is not the intended way to run the code and finish the work 
+(mentioned by instructors, probably get not heard or not understood).
+
+
