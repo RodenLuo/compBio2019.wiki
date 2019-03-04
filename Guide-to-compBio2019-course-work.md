@@ -1,5 +1,21 @@
 This wiki page is intended to give an auxiliary guide to the compBio2019 course work. One will need to roughly scan the course work PDFs given by instructors at least once and then read this guide. After reading this guide, one may need to read again the course work PDFs several times while doing the homework. Good luck.
 
+# Table of contents
+
+- [Work on IBEX](https://github.com/RodenLuo/compBio2019/wiki/Guide-to-compBio2019-course-work#work-on-ibex)
+    - [Basics](https://github.com/RodenLuo/compBio2019/wiki/Guide-to-compBio2019-course-work#basics)
+    - [`vi` and `cat` on command line vs. desktop graphics](https://github.com/RodenLuo/compBio2019/wiki/Guide-to-compBio2019-course-work#vi-and-cat-on-command-line-vs-desktop-graphics)
+        - [`vi`](https://github.com/RodenLuo/compBio2019/wiki/Guide-to-compBio2019-course-work#vi)
+        - [`cat`](https://github.com/RodenLuo/compBio2019/wiki/Guide-to-compBio2019-course-work#cat)
+- [For course work](https://github.com/RodenLuo/compBio2019/wiki/Guide-to-compBio2019-course-work#for-course-work)
+    - [Locate where is the code](https://github.com/RodenLuo/compBio2019/wiki/Guide-to-compBio2019-course-work#locate-where-is-the-code)
+    - [How to run code/script](https://github.com/RodenLuo/compBio2019/wiki/Guide-to-compBio2019-course-work#how-to-run-codescript)
+    - [What is the meaning of "`sbatch <script_name>`"](https://github.com/RodenLuo/compBio2019/wiki/Guide-to-compBio2019-course-work#what-is-the-meaning-of-sbatch-script_name)
+    - [What exactly need to be done in the course work?](https://github.com/RodenLuo/compBio2019/wiki/Guide-to-compBio2019-course-work#what-exactly-need-to-be-done-in-the-course-work)
+        - [What exactly to be changed?](https://github.com/RodenLuo/compBio2019/wiki/Guide-to-compBio2019-course-work#what-exactly-to-be-changed)
+    - [Before you go](https://github.com/RodenLuo/compBio2019/wiki/Guide-to-compBio2019-course-work#before-you-go)
+    
+
 
 ## Work on IBEX
 
